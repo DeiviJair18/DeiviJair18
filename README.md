@@ -1,9 +1,9 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Deivi%20Jair&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniero%20de%20Sistemas%20%7C%20Desarrollador%20Full-Stack%20%26%20Mobile&descAlignY=62&descSize=17" alt="Deivi Jair Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Deivi%20Jair&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ingeniero%20de%20Sistemas%20%7C%20Desarrollador%20Full-Stack%20y%20Mobile&descAlignY=62&descSize=17" alt="Deivi Jair Banner" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hola%2C+soy+Deivi+Jair+%F0%9F%91%8B;Ingeniero+de+Sistemas+%F0%9F%92%BB;Desarrollador+Full-Stack+%26+Mobile+%F0%9F%9A%80;TypeScript+%E2%80%A2+Vue+3+%E2%80%A2+Laravel+%E2%80%A2+React+Native+%E2%80%A2+Firebase" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hola%2C+soy+Deivi+Jair;Ingeniero+de+Sistemas;Desarrollador+Full-Stack+y+Mobile;TypeScript+%E2%80%A2+Vue+3+%E2%80%A2+Laravel+%E2%80%A2+React+Native+%E2%80%A2+Firebase" alt="Typing SVG" />
 </div>
 
 ---
